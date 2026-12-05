@@ -1,5 +1,8 @@
-<h1 align="center">
-  <img src="assets/boas-vindas.svg" width="490" alt="Olá, seja bem-vindo! Sou o Lopes H. Desenvolvedor full stack.">
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/boas-vindas.svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&amp;size=24&amp;duration=3000&amp;pause=850&amp;color=6675CC&amp;width=480&amp;height=48&amp;vCenter=true&amp;lines=Ol%C3%A1%2C%20seja%20bem-vindo!;Eu%20sou%20o%20Hugo%20Lopes.;Desenvolvedor%20full%20stack;Front-end%20%C2%B7%20Vue.js%20e%20Tailwind;Back-end%20%C2%B7%20Django%20e%20FastAPI" width="480" height="48" alt="Olá, seja bem-vindo! Eu sou o Hugo Lopes, desenvolvedor full stack.">
+  </picture>
 </h1>
 
 **Desenvolvimento full stack · Bacharelando em Sistemas de Informação no IFC**
@@ -65,9 +68,8 @@ Sistema de gestão financeira que desenvolvi em equipe, com Vue 3 no front-end e
   <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-B93E28?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
 </p>
 
-## O que eu entrego para os times
+## Como trabalho em equipe
 
-- **Interfaces robustas** · Construo interfaces em Vue com componentes reutilizáveis e feedback claro quando os dados carregam ou uma operação falha.
-- **Back-end eficiente** · Organizo APIs com validação de dados e regras de negócio fáceis de localizar e testar.
-- **Melhoria contínua** · Refatoro trechos difíceis de manter, escrevo testes e automatizo tarefas repetitivas.
-- **Colaboração** · Compartilho o contexto das decisões e divido o trabalho em entregas que o time consegue revisar e integrar.
+Quando uma tarefa envolve a interface e a API, gosto de combinar com o time quais dados precisam passar entre elas e como vamos testar esse fluxo. Trabalho em mudanças pequenas para facilitar as revisões e ajusto o código a partir dos testes e dos comentários da equipe.
+
+No CredCode, publiquei os manifestos de Kubernetes em um repositório próprio. Assim, a configuração de deploy fica versionada e quem precisa publicar a aplicação pode consultar os arquivos usados na implantação.
