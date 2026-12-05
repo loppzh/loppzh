@@ -2,6 +2,10 @@
   <img src="assets/abertura.svg" alt="Olá, seja bem-vindo! Eu sou o Hugo Lopes, desenvolvedor full stack.">
 </p>
 
+<p align="center">
+  <img src="assets/atividade.svg" alt="Calendário de contribuições públicas, assinatura HUGO em quadrados verdes e cobrinha roxa animada">
+</p>
+
 ### Sobre mim
 
 Sou Hugo Lopes, estudante de Sistemas de Informação no Instituto Federal Catarinense. Desenvolvo aplicações web e gosto de entender o trabalho que elas precisam organizar, seja acompanhar um pedido, consultar o estoque ou registrar uma movimentação financeira. Nos meus projetos, atuo da interface à publicação.
