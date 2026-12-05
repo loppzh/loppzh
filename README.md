@@ -5,7 +5,9 @@
   </picture>
 </h1>
 
-**Desenvolvimento full stack · Bacharelando em Sistemas de Informação no IFC**
+## Sobre mim
+
+Sou Hugo Lopes, estudante de Sistemas de Informação no Instituto Federal Catarinense. Desenvolvo aplicações web e gosto de entender o trabalho que elas precisam organizar, seja acompanhar um pedido, consultar o estoque ou registrar uma movimentação financeira. Nos meus projetos, atuo da interface à publicação.
 
 <p>
   <a href="https://github.com/loppzh"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
@@ -13,32 +15,6 @@
   <a href="mailto:contatoloppzh@gmail.com"><img src="https://img.shields.io/badge/Gmail-A43D34?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
   <a href="https://curriculo-portfolio-fullstack.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-53459B?style=for-the-badge" alt="Portfólio"></a>
   <a href="https://ifbooks-ruby.vercel.app/"><img src="https://img.shields.io/badge/Vercel-24292F?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel"></a>
-</p>
-
-## Sobre mim
-
-Faço bacharelado em Sistemas de Informação no Instituto Federal Catarinense. Meus projetos vão da interface em Vue.js à API em Python. Também trabalho com Docker e automação de deploy para levar essas aplicações do ambiente de desenvolvimento à publicação.
-
-## Projetos em destaque
-
-### BluePen
-
-Reúne uma loja virtual e um sistema de gestão de fábrica, com catálogo, carrinho, controle de estoque e acompanhamento de produção. A interface usa Vue 3 e a API usa Django REST Framework.
-
-<p>
-  <a href="https://github.com/Vencce/BluePen2.0_Front"><img src="https://img.shields.io/badge/Front--end-35495E?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Front-end do BluePen"></a>
-  <a href="https://github.com/Vencce/BluePen-Back"><img src="https://img.shields.io/badge/Back--end-35495E?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Back-end do BluePen"></a>
-  <a href="https://bluepen.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do BluePen"></a>
-</p>
-
-### CredCode
-
-Sistema de gestão financeira que desenvolvi em equipe, com Vue 3 no front-end e Django no back-end. O projeto usa Docker e GitHub Actions, e publiquei os manifestos de deploy em Kubernetes em um repositório próprio.
-
-<p>
-  <a href="https://github.com/Vencce/CredCode"><img src="https://img.shields.io/badge/C%C3%B3digo-35495E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código do CredCode"></a>
-  <a href="https://github.com/loppzh/credcode-k8s"><img src="https://img.shields.io/badge/Deploy%20em%20Kubernetes-35495E?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Deploy do CredCode em Kubernetes"></a>
-  <a href="https://cred-code.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do CredCode"></a>
 </p>
 
 ## Tecnologias e ferramentas
@@ -68,8 +44,26 @@ Sistema de gestão financeira que desenvolvi em equipe, com Vue 3 no front-end e
   <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-B93E28?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
 </p>
 
-## Como trabalho em equipe
+## O que posso entregar
 
-Quando uma tarefa envolve a interface e a API, gosto de combinar com o time quais dados precisam passar entre elas e como vamos testar esse fluxo. Trabalho em mudanças pequenas para facilitar as revisões e ajusto o código a partir dos testes e dos comentários da equipe.
+Posso transformar um fluxo de trabalho em uma aplicação web, conectando a interface às regras de negócio e preparando o deploy. Em equipe, combino cedo quais dados e validações cada etapa exige. Divido a implementação em partes que já podem ser testadas e revisadas.
 
-No CredCode, publiquei os manifestos de Kubernetes em um repositório próprio. Assim, a configuração de deploy fica versionada e quem precisa publicar a aplicação pode consultar os arquivos usados na implantação.
+### BluePen · Da venda ao estoque
+
+O BluePen reúne loja virtual e gestão de fábrica em uma aplicação. Quem compra pode navegar pelo catálogo e montar o carrinho. Quem opera acompanha estoque e produção pelo painel. A interface em Vue 3 se conecta a uma API em Django REST Framework.
+
+<p>
+  <a href="https://github.com/Vencce/BluePen2.0_Front"><img src="https://img.shields.io/badge/Front--end-35495E?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Front-end do BluePen"></a>
+  <a href="https://github.com/Vencce/BluePen-Back"><img src="https://img.shields.io/badge/Back--end-35495E?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Back-end do BluePen"></a>
+  <a href="https://bluepen.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do BluePen"></a>
+</p>
+
+### CredCode · Um deploy que a equipe pode reproduzir
+
+O CredCode é um sistema de gestão financeira que desenvolvi em equipe com Vue 3 e Django. O projeto usa Docker e GitHub Actions. Publiquei os manifestos do Kubernetes para que a equipe possa revisar a configuração e reaproveitá-la nas próximas implantações.
+
+<p>
+  <a href="https://github.com/Vencce/CredCode"><img src="https://img.shields.io/badge/C%C3%B3digo-35495E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código do CredCode"></a>
+  <a href="https://github.com/loppzh/credcode-k8s"><img src="https://img.shields.io/badge/Deploy%20em%20Kubernetes-35495E?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Deploy do CredCode em Kubernetes"></a>
+  <a href="https://cred-code.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do CredCode"></a>
+</p>
