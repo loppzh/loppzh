@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/atividade.svg" alt="Calendário de contribuições públicas, assinatura Hugo Lopes em quadrados verdes e cobrinha roxa animada">
+  <img src="assets/atividade.svg" alt="Calendário de contribuições públicas e cobrinha roxa animada">
 </p>
 
 ### Sobre mim
