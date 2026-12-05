@@ -7,9 +7,9 @@
 <p>
   <a href="https://github.com/loppzh"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/hugo-mano%C3%A9l-de-souza-lopes-8422382ba/"><img src="https://img.shields.io/badge/LinkedIn-0866A5?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:contatoLOPPzH@gmail.com"><img src="https://img.shields.io/badge/Gmail-A43D34?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
+  <a href="mailto:contatoloppzh@gmail.com"><img src="https://img.shields.io/badge/Gmail-A43D34?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
   <a href="https://curriculo-portfolio-fullstack.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-53459B?style=for-the-badge" alt="Portfólio"></a>
-  <a href="https://ifbooks-ruby.vercel.app/"><img src="https://img.shields.io/badge/Vercel%20%C2%B7%20IFBooks-24292F?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel · IFBooks"></a>
+  <a href="https://ifbooks-ruby.vercel.app/"><img src="https://img.shields.io/badge/Vercel-24292F?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel"></a>
 </p>
 
 ## Sobre mim
@@ -37,13 +37,6 @@ Sistema de gestão financeira que desenvolvi em equipe, com Vue 3 no front-end e
   <a href="https://github.com/loppzh/credcode-k8s"><img src="https://img.shields.io/badge/Deploy%20em%20Kubernetes-35495E?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Deploy do CredCode em Kubernetes"></a>
   <a href="https://cred-code.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do CredCode"></a>
 </p>
-
-### Outros projetos
-
-- **[IFBooks](https://github.com/loppzh/ifbooks)** · Catálogo de livros com carrinho de compras em Vue 3 e Pinia.
-- **[Infraestrutura com GitOps](https://github.com/loppzh/avaliacao-devops)** · Infraestrutura na AWS com Terraform e Ansible e deploy contínuo com K3s e Argo CD.
-- **[API com FastAPI e CI](https://github.com/loppzh/ci-sum-python)** · API em Python com testes em pytest e publicação automatizada da imagem Docker.
-- **[Refatoração da interface do SIGAA](https://github.com/loppzh/SIGAA-REFATORACAO/tree/main/projetos-ifc/sigaa-vue)** · Projeto acadêmico em Vue 3 com telas de login e painel.
 
 ## Tecnologias e ferramentas
 
