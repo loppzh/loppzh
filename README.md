@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/cobrinha-regras.svg" alt="Cobrinha roxa em quatro fases, comendo os quadradinhos do verde mais escuro ao mais claro">
+  <img src="assets/cobrinha-retorno.svg" alt="Cobrinha roxa em quatro fases com quadradinhos decorativos, voltando ao início após completar cada fase">
 </p>
 
 ### Sobre mim
