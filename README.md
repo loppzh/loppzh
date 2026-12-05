@@ -1,8 +1,5 @@
 <h1>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/boas-vindas.svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&amp;size=24&amp;duration=3000&amp;pause=850&amp;color=6675CC&amp;width=480&amp;height=48&amp;vCenter=true&amp;lines=Ol%C3%A1%2C%20seja%20bem-vindo!;Eu%20sou%20o%20Hugo%20Lopes.;Desenvolvedor%20full%20stack;Front-end%20%C2%B7%20Vue.js%20e%20Tailwind;Back-end%20%C2%B7%20Django%20e%20FastAPI" width="480" height="48" alt="Olá, seja bem-vindo! Eu sou o Hugo Lopes, desenvolvedor full stack.">
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&amp;size=24&amp;duration=3000&amp;pause=850&amp;repeat=true&amp;color=6675CC&amp;width=480&amp;height=48&amp;vCenter=true&amp;lines=Ol%C3%A1%2C%20seja%20bem-vindo!;Eu%20sou%20o%20Hugo%20Lopes.;Desenvolvedor%20full%20stack;Front-end%20%C2%B7%20Vue.js%20e%20Tailwind;Back-end%20%C2%B7%20Django%20e%20FastAPI" width="480" height="48" alt="Olá, seja bem-vindo! Eu sou o Hugo Lopes, desenvolvedor full stack.">
 </h1>
 
 ## Sobre mim
