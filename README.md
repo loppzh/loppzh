@@ -1,8 +1,8 @@
-<h1 align="center">
+<p align="center">
   <img src="assets/abertura.svg" alt="Olá, seja bem-vindo! Eu sou o Hugo Lopes, desenvolvedor full stack.">
-</h1>
+</p>
 
-## Sobre mim
+### Sobre mim
 
 Sou Hugo Lopes, estudante de Sistemas de Informação no Instituto Federal Catarinense. Desenvolvo aplicações web e gosto de entender o trabalho que elas precisam organizar, seja acompanhar um pedido, consultar o estoque ou registrar uma movimentação financeira. Nos meus projetos, atuo da interface à publicação.
 
@@ -14,7 +14,7 @@ Sou Hugo Lopes, estudante de Sistemas de Informação no Instituto Federal Catar
   <a href="https://ifbooks-ruby.vercel.app/"><img src="https://img.shields.io/badge/Vercel-24292F?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel"></a>
 </p>
 
-## Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
 <p>
   <strong>Front-end</strong><br>
@@ -41,11 +41,11 @@ Sou Hugo Lopes, estudante de Sistemas de Informação no Instituto Federal Catar
   <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-B93E28?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
 </p>
 
-## O que posso entregar
+### O que posso entregar
 
 Posso transformar um fluxo de trabalho em uma aplicação web, conectando a interface às regras de negócio e preparando o deploy. Em equipe, combino cedo quais dados e validações cada etapa exige. Divido a implementação em partes que já podem ser testadas e revisadas.
 
-### BluePen · Da venda ao estoque
+#### BluePen · Da venda ao estoque
 
 O BluePen reúne loja virtual e gestão de fábrica em uma aplicação. Quem compra pode navegar pelo catálogo e montar o carrinho. Quem opera acompanha estoque e produção pelo painel. A interface em Vue 3 se conecta a uma API em Django REST Framework.
 
@@ -55,7 +55,7 @@ O BluePen reúne loja virtual e gestão de fábrica em uma aplicação. Quem com
   <a href="https://bluepen.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do BluePen"></a>
 </p>
 
-### CredCode · Um deploy que a equipe pode reproduzir
+#### CredCode · Um deploy que a equipe pode reproduzir
 
 O CredCode é um sistema de gestão financeira que desenvolvi em equipe com Vue 3 e Django. O projeto usa Docker e GitHub Actions. Publiquei os manifestos do Kubernetes para que a equipe possa revisar a configuração e reaproveitá-la nas próximas implantações.
 
