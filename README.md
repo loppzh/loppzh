@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/atividade.svg" alt="Calendário de contribuições públicas e cobrinha roxa animada">
+  <img src="assets/contribuicoes-cobrinha.svg" alt="Cobrinha roxa percorrendo o calendário de contribuições de Hugo Lopes">
 </p>
 
 ### Sobre mim
