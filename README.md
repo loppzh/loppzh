@@ -66,5 +66,5 @@ O CredCode é um sistema de gestão financeira que desenvolvi em equipe com Vue 
 <p>
   <a href="https://github.com/Vencce/CredCode"><img src="https://img.shields.io/badge/C%C3%B3digo-35495E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código do CredCode"></a>
   <a href="https://github.com/loppzh/credcode-k8s"><img src="https://img.shields.io/badge/Deploy%20em%20Kubernetes-35495E?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Deploy do CredCode em Kubernetes"></a>
-  <a href="https://cred-code.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do CredCode"></a>
+  <a href="https://credcode.vercel.app/"><img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-246857?style=for-the-badge" alt="Demonstração do CredCode"></a>
 </p>
